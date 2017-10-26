@@ -13,4 +13,5 @@
 * Much more, Could be tailored according to User's specification.  
 
 ### Monthly Sales Report  
+![](https://github.com/hamzaowais/api/blob/master/img/monthlySales.png?raw=true)
  
