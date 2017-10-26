@@ -27,4 +27,10 @@
 ![](https://github.com/hamzaowais/api/blob/master/img/googleInfoItem.png?raw=true)
  
 ### Example of an invoice sent to hamza.agreed@gmail.com worth of 2 dollars.
+![](https://github.com/hamzaowais/api/blob/master/img/form1.png?raw=true)
+![](https://github.com/hamzaowais/api/blob/master/img/form2.png?raw=true)
+![](https://github.com/hamzaowais/api/blob/master/img/form2.png?raw=true)
+### Confirmation of the Email Sent
+![](https://github.com/hamzaowais/api/blob/master/img/sentInvoice.png?raw=true)
+
 
