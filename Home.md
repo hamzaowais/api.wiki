@@ -14,4 +14,17 @@
 
 ### Monthly Sales Report  
 ![](https://github.com/hamzaowais/api/blob/master/img/monthlySales.png?raw=true)
+
+### Report of Unpaid Paypal Invoices  
+![](https://github.com/hamzaowais/api/blob/master/img/unpaidInvoice.png?raw=true)
+
+### Report of Paid Paypal Invoices  
+![](https://github.com/hamzaowais/api/blob/master/img/paidInvoice.png?raw=true)
+
+### Google Form to Create Paypal invoice  
+![](https://github.com/hamzaowais/api/blob/master/img/googleForm1.png?raw=true)
+![](https://github.com/hamzaowais/api/blob/master/img/googleFormBillingSalesInfo.png?raw=true)
+![](https://github.com/hamzaowais/api/blob/master/img/googleInfoItem.png?raw=true)
  
+### Example of an invoice sent to hamza.agreed@gmail.com worth of 2 dollars.
+
