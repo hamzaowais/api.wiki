@@ -9,4 +9,8 @@
 * Report of Unpaid Paypal Invoices
 * Report of Paid Paypal Invoices
 * Using Google Form to Create Paypal invoice.
-* Send notification triggered 
+* Send notification email timely triggered. 
+* Much more, Could be tailored according to User's specification.  
+
+### Monthly Sales Report  
+ 
